@@ -1,0 +1,428 @@
+<!doctype html><html lang="ko"><head><link rel="icon" type="image/png" href="data:image/png;base64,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"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#33475B"><meta name="mobile-web-app-capable" content="yes">
+<title>직원 휴무·연차 달력</title><style>
+:root{--bg:#f1f4f8;--card:#fff;--tx:#1f2933;--mu:#6b7280;--ac:#2F6DB5;--nv:#33475B;--ln:#dfe4ec;--ok:#2F7D6B;--wn:#E08A1E;--rd:#D32F2F;--bl:#1565C0;--in:#fff8dc}
+@media(prefers-color-scheme:dark){:root{--bg:#10151b;--card:#1a212a;--tx:#e6eaf0;--mu:#9aa5b4;--ac:#6fa8e8;--ln:#2c3642;--in:#2b2a1c;--rd:#ff7b72;--bl:#79b8ff}}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,'Noto Sans KR','Malgun Gothic',sans-serif;font-size:14px;line-height:1.45}
+[hidden]{display:none!important}
+button{font:inherit;background:var(--ac);color:#fff;border:0;border-radius:7px;padding:6px 12px;cursor:pointer}button:hover{filter:brightness(1.08)}button:disabled{opacity:.5;cursor:default}
+button.sec{background:transparent;color:var(--tx);border:1px solid var(--ln)}button.red{background:#B8423A}button.grn{background:var(--ok)}button.org{background:var(--wn)}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--ln);border-radius:6px;padding:5px 8px}input.in,textarea.in,select.in{background:var(--in)}
+#login{min-height:100%;display:flex;align-items:center;justify-content:center;padding:20px}
+.lbox{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:28px;width:100%;max-width:380px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.lbox h1{margin:0 0 4px;font-size:22px;color:var(--nv)}.lbox p{color:var(--mu);margin:0 0 16px}.lbox input{width:100%;margin-bottom:10px;padding:9px 11px}.lbox button{width:100%;padding:10px}
+.err{color:var(--rd);font-size:13px;min-height:18px;margin-top:6px}
+#app{display:flex;min-height:100%}
+#side{width:216px;flex:none;background:var(--nv);color:#fff;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:14px 10px}
+#side .logo{font-weight:700;font-size:16px;padding:4px 8px 12px;border-bottom:1px solid rgba(255,255,255,.15);margin-bottom:8px}
+#side .logo small{display:block;font-weight:400;opacity:.7;font-size:11px;margin-top:2px}
+#side nav{flex:1;overflow:auto}
+#side nav button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:transparent;border-radius:8px;padding:9px 10px;margin:2px 0;color:#dbe4ee}
+#side nav button:hover{background:rgba(255,255,255,.1)}#side nav button.on{background:#fff;color:var(--nv);font-weight:700}
+#side .bot{border-top:1px solid rgba(255,255,255,.15);padding-top:10px;display:grid;gap:6px}
+#side .bot button{width:100%;background:rgba(255,255,255,.12)}#side .bot button.exit{background:#B8423A}
+#side .ver{font-size:11.5px;opacity:.85;text-align:center;margin-top:4px}
+#main{flex:1;min-width:0;padding:14px 18px 40px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}.bar h2{margin:0 8px 0 0;font-size:19px;color:var(--nv)}.bar .sp{flex:1}
+@media(prefers-color-scheme:dark){.bar h2{color:#cfe0f3}}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:14px;color:var(--mu)}
+.calwrap{display:grid;grid-template-columns:minmax(620px,3fr) minmax(360px,2fr);gap:14px;align-items:start}
+@media(max-width:1250px){.calwrap{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--ln);padding:4px 6px;text-align:center;font-size:13px}th{background:#33475b;color:#fff;font-weight:600}
+td.l{text-align:left}tr.tot td{font-weight:700;background:rgba(127,127,127,.12)}.hc{background:#2F6DB5!important}
+.cal{table-layout:fixed}.cal th{padding:5px}.cal th.sun{background:#B8423A}.cal th.sat{background:#2F6DB5}
+.cal td{height:96px;vertical-align:top;text-align:left;padding:3px 4px;cursor:pointer;position:relative}
+.cal td.out{background:rgba(127,127,127,.14);cursor:default}.cal td.hol{background:rgba(211,47,47,.10)}
+.cal .dn{font-weight:700;font-size:13px;display:flex;justify-content:space-between;gap:4px}.cal .sun .dn,.cal td.sun .dn,.cal td.hol .dn{color:var(--rd)}.cal td.sat .dn{color:var(--bl)}
+.cal .hn{font-size:10px;color:var(--rd);font-weight:400}
+.chip{display:block;font-size:11.5px;border-radius:4px;padding:0 4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-off{background:#DDEFE3;color:#1F6B3B}.k-lv{background:#FFE0B8;color:#8A4B00}.k-half{background:#FFF3B0;color:#6B5B00}.k-co{background:#DCEBFA;color:#1F4E8C;font-weight:600}
+.memo{font-size:10.5px;color:#8A6D00;background:var(--in);border-radius:3px;padding:0 3px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cal td.tdy{box-shadow:inset 0 0 0 2px var(--ac)}
+.legend{font-size:12px;color:var(--mu);margin-top:6px}
+.dif{background:#FFE8B3!important;color:#8A4B00!important;font-weight:700}
+.small{font-size:12px;color:var(--mu)}
+.otc td{height:auto;min-height:120px}.ot{display:flex;align-items:center;gap:3px;margin-top:2px;font-size:11.5px}.ot span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ot input{width:78px;padding:1px 3px;font-size:12px}.ot b{width:34px;text-align:right;color:var(--bl);font-size:11.5px}
+.otg th,.otg td{padding:2px 1px;font-size:12px;min-width:26px}.otg td input{width:34px;padding:1px 0;text-align:center;font-size:12px;background:#EAF2FC;color:#1F4E8C;border-radius:3px}
+.otg td.lb{min-width:42px}.otg .sat{color:var(--bl)}.otg .sun{color:var(--rd)}
+.cmp th,.cmp td{font-size:12px;padding:3px 2px;min-width:38px}
+.modalbg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:50;padding:14px}
+.modal{background:var(--card);border-radius:14px;padding:18px;width:100%;max-width:520px;max-height:92vh;overflow:auto}.modal h3{margin:0 0 10px;font-size:17px;color:var(--tx)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.li{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ln);padding:5px 0}
+.drop{border:3px dashed var(--ln);border-radius:16px;padding:46px 20px;text-align:center;color:var(--mu);transition:.15s}.drop.over{border-color:var(--ac);background:rgba(47,109,181,.08);color:var(--ac)}
+.drop big{display:block;font-size:40px}.drop b{color:var(--tx)}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:9px;z-index:99;opacity:0;transition:.25s;pointer-events:none}#toast.on{opacity:.95}
+.empt input{width:100%;min-width:60px}.empt td{padding:3px}
+.printonly{display:none}
+@media(max-width:820px){#app{flex-direction:column}#side{width:100%;height:auto;position:static;flex-direction:column;padding:8px}#side nav{display:flex;flex-wrap:wrap;gap:4px}#side nav button{width:auto}#side .bot{grid-auto-flow:column}}
+@media(max-width:820px){body{font-size:14px}#main{padding:8px 8px 30px}#side{padding:6px 6px 4px;position:sticky;top:0;z-index:20}#side .logo{display:none}
+ #side nav{flex-wrap:nowrap;overflow-x:auto;gap:2px;-webkit-overflow-scrolling:touch}#side nav button{flex:none;padding:7px 10px;margin:0;white-space:nowrap;font-size:13px}
+ #side .bot{grid-auto-flow:column;grid-auto-columns:1fr;padding-top:5px;margin-top:4px;gap:4px}#side .bot button{padding:5px 4px;font-size:12px}#side .ver{display:none}
+ .calwrap{grid-template-columns:1fr!important}.card{overflow-x:auto;padding:8px}.cal{min-width:600px}.cal td{height:78px}.otc{min-width:640px}.otg,.cmp,.empt{min-width:560px}
+ .bar h2{font-size:17px}.modal{padding:14px}button,input,select{min-height:34px}}
+@media print{
+ @page{size:A4 landscape;margin:6mm}
+ body{background:#fff;color:#000}#side,.bar,.noprint,#toast{display:none!important}#main{padding:0}.card{border:0;padding:0}
+ .calwrap{display:block}.printonly{display:block}
+ .cal td{height:78px;font-size:10px}.chip{font-size:9.5px}th{background:#444!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body.printall #view{display:none}body:not(.printall) #pall{display:none}
+ .otg td,.otg th{font-size:9px}.otg td input{border:0;background:transparent;width:28px;font-size:9px;padding:0}
+}
+</style></head><body><datalist id="tl"></datalist>
+<div id="login" hidden><div class="lbox"><h1>📅 직원 휴무·연차 달력</h1><p id="lmsg">비밀번호를 입력하세요.</p>
+<input type="password" id="pw1" placeholder="비밀번호" autocomplete="current-password"><input type="password" id="pw2" placeholder="비밀번호 확인" hidden autocomplete="new-password">
+<button id="lbtn">로그인</button><button id="lskip" class="sec" hidden style="margin-top:8px;color:var(--tx)">비밀번호 없이 사용</button><div class="err" id="lerr"></div><p style="margin:14px 0 0;font-size:12px;text-align:center">v1.1 Android · Product by z2roN</p></div></div>
+<div id="app" hidden>
+<aside id="side"><div class="logo">📅 직원 휴무·연차<small>자동계산 달력</small></div>
+<nav id="nav"></nav>
+<div class="bot"><button id="bOut">↩ 로그아웃</button><button id="bExit" class="exit">⏻ 앱 종료</button><div class="ver">버전 v1.1 Android<br>Product by z2roN</div></div></aside>
+<main id="main"><div class="bar" id="bar"></div><div id="view"></div><div id="pall"></div></main></div>
+<div id="modalroot"></div><div id="toast"></div>
+<script>
+(function(){/* ===== 로컬 백엔드 (PC 버전 Python 코드를 그대로 옮김) — 데이터는 이 기기의 브라우저 저장소에 보관 ===== */
+const VERSION='1.1 Android',APP_NAME='직원 휴무·연차 달력',KINDS=['휴무','연차','반차','회사휴무','회사연차','회사반차'],MAX_EMP=15,ITEMS=['휴무일수','반차','연차','초과시간'];
+const DEFAULT_HOLIDAYS=[["2025-01-01", "신정"], ["2025-01-27", "임시공휴일"], ["2025-01-28", "설날연휴"], ["2025-01-29", "설날"], ["2025-01-30", "설날연휴"], ["2025-03-01", "삼일절"], ["2025-03-03", "대체공휴일"], ["2025-05-05", "어린이날·부처님오신날"], ["2025-05-06", "대체공휴일"], ["2025-06-03", "대통령선거"], ["2025-06-06", "현충일"], ["2025-08-15", "광복절"], ["2025-10-03", "개천절"], ["2025-10-05", "추석연휴"], ["2025-10-06", "추석"], ["2025-10-07", "추석연휴"], ["2025-10-08", "대체공휴일"], ["2025-10-09", "한글날"], ["2025-12-25", "성탄절"], ["2026-01-01", "신정"], ["2026-02-16", "설날연휴"], ["2026-02-17", "설날"], ["2026-02-18", "설날연휴"], ["2026-03-01", "삼일절"], ["2026-03-02", "대체공휴일"], ["2026-05-05", "어린이날"], ["2026-05-24", "부처님오신날"], ["2026-05-25", "대체공휴일"], ["2026-06-03", "지방선거"], ["2026-06-06", "현충일"], ["2026-07-17", "제헌절"], ["2026-08-15", "광복절"], ["2026-08-17", "대체공휴일"], ["2026-09-24", "추석연휴"], ["2026-09-25", "추석"], ["2026-09-26", "추석연휴"], ["2026-10-03", "개천절"], ["2026-10-05", "대체공휴일"], ["2026-10-09", "한글날"], ["2026-12-25", "성탄절"], ["2027-01-01", "신정"], ["2027-02-06", "설날연휴"], ["2027-02-07", "설날"], ["2027-02-08", "설날연휴"], ["2027-02-09", "대체공휴일"], ["2027-03-01", "삼일절"], ["2027-05-05", "어린이날"], ["2027-05-13", "부처님오신날"], ["2027-06-06", "현충일"], ["2027-07-17", "제헌절"], ["2027-08-15", "광복절"], ["2027-08-16", "대체공휴일"], ["2027-09-14", "추석연휴"], ["2027-09-15", "추석"], ["2027-09-16", "추석연휴"], ["2027-10-03", "개천절"], ["2027-10-04", "대체공휴일"], ["2027-10-09", "한글날"], ["2027-10-11", "대체공휴일"], ["2027-12-25", "성탄절"], ["2027-12-27", "대체공휴일"]];
+class HErr extends Error{constructor(m,c){super(m);this.code=c||400}}
+const p2=n=>String(n).padStart(2,'0');
+const isoD=(y,m,d)=>y+'-'+p2(m)+'-'+p2(d);
+function pdate(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s==null?'':s));if(!m)return null;const y=+m[1],mo=+m[2],d=+m[3];const t=new Date(Date.UTC(y,mo-1,d));if(t.getUTCFullYear()!==y||t.getUTCMonth()!==mo-1||t.getUTCDate()!==d)return null;return {y,m:mo,d,iso:isoD(y,mo,d)}}
+const wdayOf=(y,m,d)=>(new Date(Date.UTC(y,m-1,d)).getUTCDay()+6)%7;   // 월=0 … 일=6
+const dim=(y,m)=>new Date(Date.UTC(y,m,0)).getUTCDate();
+function addDays(o,n){const t=new Date(Date.UTC(o.y,o.m-1,o.d+n));return {y:t.getUTCFullYear(),m:t.getUTCMonth()+1,d:t.getUTCDate(),iso:isoD(t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate())}}
+const diffDays=(a,b)=>Math.round((Date.UTC(a.y,a.m-1,a.d)-Date.UTC(b.y,b.m-1,b.d))/864e5);
+const fnum=(v,def=null)=>{if(v===null||v===undefined||v==='')return def;const x=Number(v);return Number.isFinite(x)?x:def};
+function tmv(v){const m=/^\s*(\d{1,2}):(\d{2})/.exec(String(v||''));if(!m)return '';const h=+m[1],mi=+m[2];return(h<24&&mi<60)?p2(h)+':'+p2(mi):''}
+const r2=x=>x==null?null:Math.round((x+1e-9)*100)/100;
+function emptyData(){return {version:VERSION,title:'',start:0,employees:[],holidays:DEFAULT_HOLIDAYS.map(h=>[h[0],h[1]]),leave_settings:[],entries:[],dmemo:{},mmemo:{},ot:{},co_ot:{}}}
+function normalize(d){d=d||{};const o=emptyData();o.title=String(d.title||'');o.start=d.start===1?1:0;const seen=new Set();
+ for(const e of (d.employees||[])){const n=String((e&&e.name)||'').trim();if(!n||seen.has(n)||o.employees.length>=MAX_EMP)continue;seen.add(n);const hire=fnum(e.hire),al=fnum(e.allow);
+  const ox=(v)=>String(v===undefined||v===null?'O':v).toUpperCase()==='X'?'X':'O';
+  o.employees.push({name:n,dept:String(e.dept||''),pos:String(e.pos||''),hire:hire?Math.trunc(hire):null,hol:ox(e.hol),sat:ox(e.sat),sun:ox(e.sun),allow:al,tin:tmv(e.tin),tout:tmv(e.tout)})}
+ if(d.holidays!=null){o.holidays=[];for(const h of d.holidays){if(h&&h.length>=2&&pdate(h[0]))o.holidays.push([pdate(h[0]).iso,String(h[1]||'')])}o.holidays.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:(a[1]<b[1]?-1:a[1]>b[1]?1:0))}
+ for(const s of (d.leave_settings||[])){const y=fnum(s.year),n=String(s.name||'');if(y&&n)o.leave_settings.push({year:Math.trunc(y),name:n,direct:fnum(s.direct),carry:fnum(s.carry,0)||0})}
+ const es=new Set();for(const e of (d.entries||[])){const dd=pdate(e&&e.d),n=String((e&&e.n)||'');if(dd&&n&&KINDS.includes(e.k)){const key=dd.iso+'|'+n+'|'+e.k;if(!es.has(key)){es.add(key);o.entries.push({d:dd.iso,n,k:e.k})}}}
+ for(const [k,v] of Object.entries(d.dmemo||{})){if(pdate(k)&&String(v).trim())o.dmemo[pdate(k).iso]=String(v)}
+ for(const [k,v] of Object.entries(d.mmemo||{})){if(/^\d{4}-\d{2}$/.test(String(k))&&String(v).trim())o.mmemo[k]=String(v)}
+ for(const [k,v] of Object.entries(d.ot||{})){if(pdate(k)){for(const [n,t] of Object.entries(v||{})){if(tmv(t)){const iso=pdate(k).iso;(o.ot[iso]=o.ot[iso]||{})[n]=tmv(t)}}}}
+ for(const [k,v] of Object.entries(d.co_ot||{})){if(pdate(k)){for(const [n,h] of Object.entries(v||{})){if(fnum(h)!==null){const iso=pdate(k).iso;(o.co_ot[iso]=o.co_ot[iso]||{})[n]=fnum(h)}}}}
+ return o}
+const startOffset=(first,start)=>{const wd=(wdayOf(first.y,first.m,first.d)+1)%7;return((wd-start)%7+7)%7};   // 일=0 … 토=6
+class Calc{constructor(data){this.d=data;this.emps=data.employees;this.hol={};for(const h of data.holidays)this.hol[h[0]]=h[1];this.idx=new Map();
+  for(const e of data.entries){const co=e.k.startsWith('회사'),base=co?e.k.slice(2):e.k;const key=(co?1:0)+'|'+e.n+'|'+e.d;let c=this.idx.get(key);if(!c){c={'휴무':0,'연차':0,'반차':0};this.idx.set(key,c)}c[base]++}}
+ emp(name){return this.emps.find(e=>e.name===name)||null}
+ sched(e,d){const wd=wdayOf(d.y,d.m,d.d);if(wd===5)return e.sat==='O'?0:1;if(wd===6)return e.sun==='O'?0:1;return(this.hol[d.iso]!==undefined&&e.hol==='O')?0:1}
+ day(e,d,co){const c=this.idx.get((co?1:0)+'|'+e.name+'|'+d.iso);if(!c)return [0,0,0];return [c['휴무']?1:0,Math.min(1,c['연차']+0.5*c['반차']),Math.min(1,0.5*c['반차'])]}
+ month(e,y,m,co){let o=0,h=0,l=0,work=0;for(let dd=1;dd<=dim(y,m);dd++){const d={y,m,d:dd,iso:isoD(y,m,dd)};const [off,lv,hf]=this.day(e,d,co);o+=off;l+=lv;h+=hf;work+=this.sched(e,d)*Math.max(0,1-off-lv)}
+  const al=e.allow;const offDisp=al===null?o:Math.min(o+h,al);const lvv=al===null?l:l-h+Math.max(0,o+h-al);const pre=y+'-'+p2(m);
+  let hols=0;for(const k of Object.keys(this.hol)){if(k.startsWith(pre)){const dd=pdate(k);if(dd&&wdayOf(dd.y,dd.m,dd.d)<5)hols++}}
+  return {off:offDisp,lv:lvv,work,hol:e.hol==='O'?hols:0,raw_off:o,half:h}}
+ grant(e,y){const ls=this.d.leave_settings.filter(s=>s.year===y&&s.name===e.name);const direct=ls.filter(s=>s.direct!==null).map(s=>s.direct);const hire=e.hire;let base;
+  if(direct.length)base=direct.reduce((a,b)=>a+b,0);else if(!hire||y<hire)base=0;else if(y===hire)base=11;else base=Math.min(25,15+Math.floor((y-hire-1)/2));
+  return base+ls.reduce((a,s)=>a+s.carry,0)}
+ cum(e,y,m,co){let s=0;for(let k=1;k<=m;k++)s+=this.month(e,y,k,co).lv;return s}
+ count(e,y,m,kind){const pre=y+'-'+p2(m);return this.d.entries.filter(x=>x.n===e.name&&x.k===kind&&x.d.startsWith(pre)).length}
+ otHours(name,ds){const e=this.emp(name);const t=(this.d.ot[ds]||{})[name];if(!e||!t||!e.tout)return 0;const a=+t.slice(0,2)*60+ +t.slice(3),b=+e.tout.slice(0,2)*60+ +e.tout.slice(3);return a>b?Math.floor((a-b)/30)*0.5:0}
+ otMonth(name,y,m){const pre=y+'-'+p2(m);let s=0;for(const k of Object.keys(this.d.ot))if(k.startsWith(pre))s+=this.otHours(name,k);return s}
+ coOtMonth(name,y,m){const pre=y+'-'+p2(m);let s=0;for(const [k,v] of Object.entries(this.d.co_ot))if(k.startsWith(pre))s+=(v[name]||0);return s}}
+function viewMonth(data,y,m){const C=new Calc(data);const first={y,m,d:1,iso:isoD(y,m,1)};const nd=dim(y,m);const off=startOffset(first,data.start);const g0=addDays(first,-off);const days=[];
+ for(let k=0;k<42;k++){const d=addDays(g0,k);const inm=d.m===m&&d.y===y;days.push({date:d.iso,day:d.d,in:inm,wd:wdayOf(d.y,d.m,d.d),hol:inm?(C.hol[d.iso]!==undefined?C.hol[d.iso]:null):null,
+  entries:inm?data.entries.filter(e=>e.d===d.iso).map(e=>({n:e.n,k:e.k})):[],memo:inm?(data.dmemo[d.iso]||''):''})}
+ const rows=[];const KS=['off','hol','lv','cum','work','co_off','d_off','co_lv','d_lv','co_cum','d_cum'];const tot={};KS.forEach(k=>tot[k]=0);
+ for(const e of C.emps){const s=C.month(e,y,m),sc=C.month(e,y,m,true);const cum=C.cum(e,y,m),ccum=C.cum(e,y,m,true),gr=C.grant(e,y);const weeks=[];
+  for(let w=0;w<6;w++){let tw=0,anyIn=false;for(let c=0;c<7;c++){const dd=addDays(g0,w*7+c);if(dd.m===m&&dd.y===y){anyIn=true;const [o_,l_]=C.day(e,dd);tw+=C.sched(e,dd)*Math.max(0,1-o_-l_)}}weeks.push(anyIn?r2(tw):null)}
+  const r={name:e.name,pos:e.pos,off:r2(s.off),hol:s.hol,lv:r2(s.lv),cum:r2(cum),remain:r2(gr-cum),work:r2(s.work),weeks,grant:r2(gr),co_off:r2(sc.off),d_off:r2(s.off-sc.off),co_lv:r2(sc.lv),d_lv:r2(s.lv-sc.lv),co_cum:r2(ccum),d_cum:r2(cum-ccum),co_remain:r2(gr-ccum)};
+  rows.push(r);KS.forEach(k=>tot[k]+=r[k])}
+ KS.forEach(k=>tot[k]=r2(tot[k]));let wdAll=0;for(let dd=1;dd<=nd;dd++)if(wdayOf(y,m,dd)<5)wdAll++;let holWd=0;const pre=y+'-'+p2(m);for(const k of Object.keys(C.hol)){if(k.startsWith(pre)){const dd=pdate(k);if(dd&&wdayOf(dd.y,dd.m,dd.d)<5)holWd++}}
+ return {y,m,start:data.start,title:data.title,days,rows,total:tot,mmemo:data.mmemo[pre]||'',weekdays:wdAll,hol_weekdays:holWd,employees:C.emps.map(e=>e.name)}}
+function workingNames(C,y,m){const res={};for(let dd=1;dd<=dim(y,m);dd++){const d={y,m,d:dd,iso:isoD(y,m,dd)};const names=[];for(const e of C.emps){const [off,lv]=C.day(e,d);if(C.sched(e,d)*Math.max(0,1-off-lv)>=1)names.push(e.name)}res[d.iso]=names}return res}
+function viewOtc(data,y,m){const C=new Calc(data);const wn=workingNames(C,y,m);const out=viewMonth(data,y,m).days;
+ for(const c of out){const names=c.in?wn[c.date]:[];c.work=(names||[]).map(n=>({n,time:(data.ot[c.date]||{})[n]||'',h:C.otHours(n,c.date)}));delete c.entries;delete c.memo}
+ return {y,m,start:data.start,days:out}}
+function viewOtg(data,y,m){const C=new Calc(data);const nd=dim(y,m);const rows=[];
+ for(const e of C.emps){const emp=[],co=[],diff=[];for(let dd=1;dd<=nd;dd++){const ds=isoD(y,m,dd);const a=C.otHours(e.name,ds);const b=(data.co_ot[ds]||{})[e.name];const bb=b===undefined?null:b;emp.push(a?a:null);co.push(bb);diff.push((!a&&bb===null)?null:r2((a||0)-(bb||0)))}
+  const se=emp.reduce((s,x)=>s+(x||0),0),sc=co.reduce((s,x)=>s+(x||0),0);rows.push({name:e.name,pos:e.pos,emp,co,diff,sum_emp:r2(se),sum_co:r2(sc),sum_diff:r2(se-sc)})}
+ const totE=[],totC=[],wds=[],holf=[];for(let i=0;i<nd;i++){totE.push(r2(rows.reduce((s,r)=>s+(r.emp[i]||0),0)));totC.push(r2(rows.reduce((s,r)=>s+(r.co[i]||0),0)));wds.push(wdayOf(y,m,i+1));holf.push(C.hol[isoD(y,m,i+1)]!==undefined)}
+ return {y,m,nd,wd:wds,holf,rows,tot_emp:totE,tot_co:totC,title:data.title}}
+function viewCompare(data,y,item){const C=new Calc(data);const rows=[];
+ for(const e of C.emps){const a=[],b=[];for(let m=1;m<=12;m++){if(item==='휴무일수'){a.push(C.month(e,y,m).off);b.push(C.month(e,y,m,true).off)}else if(item==='반차'){a.push(C.count(e,y,m,'반차'));b.push(C.count(e,y,m,'회사반차'))}else if(item==='연차'){a.push(C.month(e,y,m).lv);b.push(C.month(e,y,m,true).lv)}else{a.push(C.otMonth(e.name,y,m));b.push(C.coOtMonth(e.name,y,m))}}
+  const d=a.map((x,i)=>x-b[i]);const cum=[];let s=0;for(const x of d){s+=x;cum.push(r2(s))}
+  rows.push({name:e.name,pos:e.pos,emp:a.map(r2),co:b.map(r2),diff:d.map(r2),sum_emp:r2(a.reduce((x,y)=>x+y,0)),sum_co:r2(b.reduce((x,y)=>x+y,0)),sum_diff:r2(d.reduce((x,y)=>x+y,0)),cum})}
+ return {y,item,rows}}
+function viewYear(data,y){const C=new Calc(data);const rows=[];for(const e of C.emps){const ms=[];for(let m=1;m<=12;m++)ms.push(r2(C.month(e,y,m).lv));const gr=C.grant(e,y);const used=ms.reduce((a,b)=>a+b,0);rows.push({name:e.name,dept:e.dept,pos:e.pos,grant:r2(gr),months:ms,used:r2(used),remain:r2(gr-used)})}return {y,rows}}
+function renameEverywhere(data,o,n){for(const e of data.entries)if(e.n===o)e.n=n;for(const s of data.leave_settings)if(s.name===o)s.name=n;for(const k of ['ot','co_ot'])for(const v of Object.values(data[k]))if(Object.prototype.hasOwnProperty.call(v,o)){v[n]=v[o];delete v[o]}}
+function addEntry(data,ds,name,kind){if(!pdate(ds)||!KINDS.includes(kind)||!data.employees.some(e=>e.name===name))throw new HErr('입력값이 올바르지 않습니다.');if(data.entries.some(e=>e.d===ds&&e.n===name&&e.k===kind))return;data.entries.push({d:ds,n:name,k:kind})}
+const summary=d=>({employees:d.employees.length,entries:d.entries.length,holidays:d.holidays.length,ot:Object.values(d.ot).reduce((s,v)=>s+Object.keys(v).length,0),co_ot:Object.values(d.co_ot).reduce((s,v)=>s+Object.keys(v).length,0),memos:Object.keys(d.dmemo).length+Object.keys(d.mmemo).length});
+/* ---- 저장소 ---- */
+const MEM={};const LS={get(k){try{const v=localStorage.getItem(k);if(v!==null)return v}catch(e){}return MEM[k]===undefined?null:MEM[k]},set(k,v){MEM[k]=v;try{localStorage.setItem(k,v)}catch(e){}}};
+let DATA;try{const t=LS.get('lc_data');DATA=t?normalize(JSON.parse(t)):emptyData()}catch(e){DATA=emptyData()}
+let AUTH=null;try{AUTH=JSON.parse(LS.get('lc_auth')||'null')}catch(e){AUTH=null}
+const saveData=()=>LS.set('lc_data',JSON.stringify(DATA));
+async function sha(pw,salt){const enc=new TextEncoder();if(window.crypto&&crypto.subtle){const k=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);const b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode(salt),iterations:200000},k,256);return Array.from(new Uint8Array(b)).map(x=>p2(x.toString(16))).join('')}
+ let h=5381;const s=salt+'|'+pw;for(let r=0;r<2000;r++)for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'x'+h.toString(16)}
+const rnd=()=>Array.from(crypto.getRandomValues?crypto.getRandomValues(new Uint8Array(16)):new Uint8Array(16).map(()=>Math.random()*256),x=>p2(Math.floor(x).toString(16))).join('');
+const authed=()=>AUTH===null||sessionStorage.getItem('lc_sid')==='1';
+function setSid(on){try{on?sessionStorage.setItem('lc_sid','1'):sessionStorage.removeItem('lc_sid')}catch(e){MEM.sid=on}}
+let PENDING=null,FAILS={n:0,until:0};
+function ymq(q){const t=new Date();const y=q.has('y')?parseInt(q.get('y')):t.getFullYear(),m=q.has('m')?parseInt(q.get('m')):t.getMonth()+1;if(!(y>=1990&&y<=2100&&m>=1&&m<=12))throw new HErr('연도/월이 올바르지 않습니다.');return [y,m]}
+const yq=q=>q.has('y')?parseInt(q.get('y')):new Date().getFullYear();
+async function route(method,url,body){const path=url.pathname,q=url.searchParams;const D=DATA;
+ const J=o=>({status:200,json:o});const jb=()=>{try{return JSON.parse(new TextDecoder().decode(body))}catch(e){return {}}};
+ if(path==='/api/session')return J({ok:true,need_setup:AUTH===null&&!LS.get('lc_skip'),authed:authed(),version:VERSION,protected:AUTH!==null});
+ if(path==='/api/setup'&&method==='POST'){if(AUTH!==null)throw new HErr('이미 설정되어 있습니다.');const b=jb();const pw=String(b.password||'');if(b.skip){LS.set('lc_skip','1');return J({ok:true,protected:false})}
+  if(pw.length<4)throw new HErr('비밀번호는 4자 이상이어야 합니다.');const salt=rnd();AUTH={salt,hash:await sha(pw,salt)};LS.set('lc_auth',JSON.stringify(AUTH));setSid(true);return J({ok:true})}
+ if(path==='/api/login'&&method==='POST'){const now=Date.now()/1000;if(now<FAILS.until)throw new HErr('잠시 후 다시 시도하세요. ('+Math.ceil(FAILS.until-now)+'초)',429);
+  if(AUTH&&await sha(String(jb().password||''),AUTH.salt)===AUTH.hash){FAILS.n=0;setSid(true);return J({ok:true})}
+  FAILS.n++;if(FAILS.n>=5){FAILS.until=now+30;FAILS.n=0}throw new HErr('비밀번호가 올바르지 않습니다.',401)}
+ if(path==='/api/logout'&&method==='POST'){setSid(false);return J({ok:true})}
+ if(!authed())return {status:401,json:{ok:false,error:'로그인이 필요합니다.',login:true}};
+ if(method==='GET'){
+  if(path==='/api/month'){const [y,m]=ymq(q);return J({ok:true,...viewMonth(D,y,m)})}
+  if(path==='/api/otc'){const [y,m]=ymq(q);return J({ok:true,...viewOtc(D,y,m)})}
+  if(path==='/api/otg'){const [y,m]=ymq(q);return J({ok:true,...viewOtg(D,y,m)})}
+  if(path==='/api/compare'){const item=q.get('item')||'휴무일수';if(!ITEMS.includes(item))throw new HErr('항목이 올바르지 않습니다.');return J({ok:true,...viewCompare(D,yq(q),item)})}
+  if(path==='/api/year')return J({ok:true,...viewYear(D,yq(q))});
+  if(path==='/api/employees')return J({ok:true,employees:D.employees,title:D.title,max:MAX_EMP});
+  if(path==='/api/settings')return J({ok:true,holidays:D.holidays,leave_settings:D.leave_settings,start:D.start,title:D.title,protected:AUTH!==null,employees:D.employees.map(e=>e.name)});
+  if(path==='/api/backup'){const t=new Date();const name='leave_calendar_backup_'+t.getFullYear()+p2(t.getMonth()+1)+p2(t.getDate())+'_'+p2(t.getHours())+p2(t.getMinutes())+p2(t.getSeconds())+'.json';return J({ok:true,name,data:D})}
+  if(path==='/api/info')return J({ok:true,version:VERSION,summary:summary(D),folder:'이 기기의 브라우저 저장소 (백업 파일을 꼭 따로 보관하세요)'});
+  throw new HErr('알 수 없는 요청입니다.')}
+ const b=(path==='/api/import/preview')?null:jb();
+ if(path==='/api/entry'){addEntry(D,b.d,b.n,b.k);saveData();return J({ok:true})}
+ if(path==='/api/entry/delete'){D.entries=D.entries.filter(e=>!(e.d===b.d&&e.n===b.n&&e.k===b.k));saveData();return J({ok:true})}
+ if(path==='/api/entries_range'){const a=pdate(b.from),z=pdate(b.to);if(!a||!z||diffDays(z,a)<0||diffDays(z,a)>366)throw new HErr('기간이 올바르지 않습니다. (최대 1년)');const C=new Calc(D);const e=C.emp(b.n);if(!e||!KINDS.includes(b.k))throw new HErr('직원/구분이 올바르지 않습니다.');
+  let n=0,d=a;while(diffDays(z,d)>=0){if(!(b.skip_off&&C.sched(e,d)===0)){const before=D.entries.length;addEntry(D,d.iso,e.name,b.k);n+=D.entries.length-before}d=addDays(d,1)}saveData();return J({ok:true,added:n})}
+ if(path==='/api/dmemo'){const d=pdate(b.d);if(!d)throw new HErr('날짜가 올바르지 않습니다.');const t=String(b.text||'').trim();if(t)D.dmemo[d.iso]=t.slice(0,500);else delete D.dmemo[d.iso];saveData();return J({ok:true})}
+ if(path==='/api/mmemo'){const k=String(b.ym||'');if(!/^\d{4}-\d{2}$/.test(k))throw new HErr('월이 올바르지 않습니다.');const t=String(b.text||'').trim();if(t)D.mmemo[k]=t.slice(0,2000);else delete D.mmemo[k];saveData();return J({ok:true})}
+ if(path==='/api/start'){D.start=b.start===1?1:0;saveData();return J({ok:true})}
+ if(path==='/api/ot'){const d=pdate(b.d),n=b.n,t=tmv(b.time);if(!d||!D.employees.some(e=>e.name===n))throw new HErr('입력값이 올바르지 않습니다.');if(b.time&&!t)throw new HErr('퇴근시각을 HH:MM 형식으로 입력하세요.');
+  if(t){(D.ot[d.iso]=D.ot[d.iso]||{})[n]=t}else{if(D.ot[d.iso]){delete D.ot[d.iso][n];if(!Object.keys(D.ot[d.iso]).length)delete D.ot[d.iso]}}saveData();return J({ok:true,h:new Calc(D).otHours(n,d.iso)})}
+ if(path==='/api/coot'){const d=pdate(b.d),n=b.n,h=fnum(b.hours);if(!d||!D.employees.some(e=>e.name===n))throw new HErr('입력값이 올바르지 않습니다.');if(b.hours!==null&&b.hours!==undefined&&b.hours!==''&&(h===null||h<0||h>24))throw new HErr('시간은 0~24 사이 숫자로 입력하세요.');
+  if(h!==null){(D.co_ot[d.iso]=D.co_ot[d.iso]||{})[n]=h}else{if(D.co_ot[d.iso]){delete D.co_ot[d.iso][n];if(!Object.keys(D.co_ot[d.iso]).length)delete D.co_ot[d.iso]}}saveData();return J({ok:true})}
+ if(path==='/api/employees'){const lst=b.employees||[];const names=[],ren=[];if(lst.length>MAX_EMP)throw new HErr('직원은 최대 '+MAX_EMP+'명입니다.');
+  for(const e of lst){const n=String(e.name||'').trim();if(!n)continue;if(names.includes(n))throw new HErr('이름이 중복되었습니다: '+n+' (같은 이름은 "김민수A"처럼 구분하세요)');names.push(n);const o=String(e.orig||'').trim();if(o&&o!==n)ren.push([o,n])}
+  const tmpOld=new Set(ren.map(r=>r[0]));const cur=new Set(D.employees.map(e=>e.name));for(const [o,n] of ren)if(cur.has(n)&&!tmpOld.has(n))throw new HErr('"'+n+'" 은(는) 이미 있는 이름입니다.');
+  for(const [o,n] of ren)renameEverywhere(D,o,'\u0000'+n);for(const [o,n] of ren)renameEverywhere(D,'\u0000'+n,n);
+  const nd=normalize({employees:lst,title:b.title!==undefined?b.title:D.title});D.employees=nd.employees;D.title=nd.title;saveData();return J({ok:true,renamed:ren.length})}
+ if(path==='/api/holidays'){D.holidays=normalize({holidays:b.holidays||[]}).holidays;saveData();return J({ok:true})}
+ if(path==='/api/leave_settings'){D.leave_settings=normalize({leave_settings:b.leave_settings||[]}).leave_settings;saveData();return J({ok:true})}
+ if(path==='/api/password'){const pw=String(b.new||'');if(AUTH!==null&&await sha(String(b.old||''),AUTH.salt)!==AUTH.hash)throw new HErr('현재 비밀번호가 올바르지 않습니다.');if(pw.length<4)throw new HErr('새 비밀번호는 4자 이상이어야 합니다.');const salt=rnd();AUTH={salt,hash:await sha(pw,salt)};LS.set('lc_auth',JSON.stringify(AUTH));setSid(true);return J({ok:true})}
+ if(path==='/api/import/preview'){const name=(q.get('name')||'').toLowerCase();let nd;
+  if(/\.(xlsx|xlsm)$/.test(name))throw new HErr('안드로이드 버전은 JSON 백업만 가져올 수 있습니다. 엑셀 파일은 PC 버전에서 가져온 뒤 백업(.json)을 만들어 옮겨 주세요.');
+  try{nd=normalize(JSON.parse(new TextDecoder('utf-8').decode(body).replace(/^\uFEFF/,'')))}catch(e){throw new HErr('JSON 백업 파일을 읽을 수 없습니다. (PC 버전/이 앱에서 만든 .json 파일을 선택하세요)')}
+  PENDING=nd;return J({ok:true,token:'t',summary:summary(nd),current:summary(D)})}
+ if(path==='/api/import/apply'){const nd=PENDING;PENDING=null;if(!nd)throw new HErr('가져올 데이터가 없습니다. 파일을 다시 올려 주세요.');if(!nd.start)nd.start=D.start;DATA=nd;saveData();return J({ok:true,summary:summary(nd)})}
+ if(path==='/api/clear_year'){const y=parseInt(b.year);const pre=y+'-';D.entries=D.entries.filter(e=>!e.d.startsWith(pre));for(const k of ['dmemo','ot','co_ot'])for(const key of Object.keys(D[k]))if(key.startsWith(pre))delete D[k][key];for(const key of Object.keys(D.mmemo))if(key.startsWith(pre))delete D.mmemo[key];saveData();return J({ok:true})}
+ throw new HErr('알 수 없는 요청입니다.')}
+const _realFetch=window.fetch?window.fetch.bind(window):null;
+window.fetch=async function(p,o){if(typeof p==='string'&&p.startsWith('/api/')){o=o||{};let res;try{res=await route((o.method||'GET').toUpperCase(),new URL(p,'http://local'),typeof o.body==='string'?new TextEncoder().encode(o.body):o.body)}catch(e){res={status:e.code||500,json:{ok:false,error:e instanceof HErr?e.message:'처리 중 오류: '+e}}}
+  return {status:res.status,ok:res.status<400,json:async()=>res.json}}return _realFetch(p,o)};
+})();
+const $=(s,r=document)=>r.querySelector(s);
+(function(){let o='';for(let h=0;h<24;h++)for(const m of['00','30'])o+='<option value="'+String(h).padStart(2,'0')+':'+m+'">';document.getElementById('tl').innerHTML=o})();
+function t24(v){v=String(v||'').trim();if(!v)return '';let m=v.match(/^(\d{1,2})\s*[:.;,\s]\s*(\d{1,2})$/)||v.match(/^(\d{1,2})(\d{2})$/)||v.match(/^(\d{1,2})$/);if(!m)return null;const h=+m[1],n=m[2]===undefined?0:+m[2];if(h>23||n>59)return null;return String(h).padStart(2,'0')+':'+String(n).padStart(2,'0')}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NAV=[['cal','📅','달력'],['otc','🕒','초과달력'],['otg','📋','연장기록부'],['cmp','⚖️','월별비교'],['year','📊','연차현황'],['emp','👥','직원명부'],['set','⚙️','공휴일·연차설정'],['bak','💾','백업·복원']];
+const KIND_LABEL={'휴무':'','연차':'(연)','반차':'(반)','회사휴무':'(회휴)','회사연차':'(회연)','회사반차':'(회반)'};
+const KCLS={'휴무':'k-off','연차':'k-lv','반차':'k-half','회사휴무':'k-co','회사연차':'k-co','회사반차':'k-co'};
+const now=new Date();let S={view:'cal',y:now.getFullYear(),m:now.getMonth()+1,start:0,item:'휴무일수',emps:[]};
+try{const t=JSON.parse(localStorage.getItem('lc_state')||'{}');if(t.view)S.view=t.view}catch(e){}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
+async function api(p,o){const r=await fetch(p,o);let j={};try{j=await r.json()}catch(e){}
+ if(r.status===401&&j.login){showLogin();throw new Error('login')}
+ if(!j.ok&&j.ok!==undefined){toast(j.error||'오류');throw new Error(j.error||'err')}return j}
+const post=(p,b)=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b||{})});
+const f1=v=>v==null?'':(Math.abs(v)<1e-9?'0':(Math.round(v*100)/100).toString());
+/* ---------- login ---------- */
+let SES={};
+async function boot(){SES=await (await fetch('/api/session')).json();
+ if(SES.need_setup){showLogin(true)}else if(!SES.authed){showLogin(false)}else{start()}}
+function showLogin(setup){$('#app').hidden=true;$('#login').hidden=false;
+ if(setup===undefined)setup=SES.need_setup;
+ $('#lmsg').textContent=setup?'처음 사용합니다. 사용할 비밀번호를 만드세요. (4자 이상)':'비밀번호를 입력하세요.';
+ $('#pw2').hidden=!setup;$('#lskip').hidden=!setup;$('#lbtn').textContent=setup?'비밀번호 설정하고 시작':'로그인';$('#lbtn').dataset.setup=setup?1:'';$('#pw1').value='';$('#pw2').value='';$('#lerr').textContent='';$('#pw1').focus()}
+async function doLogin(){const setup=$('#lbtn').dataset.setup;const pw=$('#pw1').value;$('#lerr').textContent='';
+ if(setup){if(pw!==$('#pw2').value){$('#lerr').textContent='비밀번호 확인이 일치하지 않습니다.';return}}
+ const r=await fetch(setup?'/api/setup':'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:pw})});
+ const j=await r.json();if(!j.ok){$('#lerr').textContent=j.error;return}SES.need_setup=false;start()}
+$('#lskip').onclick=async()=>{await fetch('/api/setup',{method:'POST',body:JSON.stringify({skip:true})});SES.need_setup=false;start()};$('#lbtn').onclick=doLogin;$('#pw1').onkeydown=$('#pw2').onkeydown=e=>{if(e.key==='Enter')doLogin()};
+function warnStore(){let ok=true;try{localStorage.setItem('lc_t','1');ok=localStorage.getItem('lc_t')==='1'}catch(e){ok=false}
+ const bad=!ok||location.protocol==='content:';const old=document.getElementById('sw');if(old)old.remove();if(!bad)return;
+ const d=document.createElement('div');d.id='sw';d.style.cssText='background:#FFE8B3;color:#6B4200;border:1px solid #E08A1E;border-radius:8px;padding:8px 10px;margin:0 0 10px;font-size:13px';
+ d.innerHTML='⚠ 이 방식(파일 앱에서 바로 열기)은 <b>데이터가 저장되지 않거나 닫으면 사라질 수 있습니다.</b> 입력 후에는 반드시 [백업·복원]에서 백업 파일을 저장하세요. 안정적인 사용은 사용법.txt의 Termux 방법을 권장합니다.';
+ document.getElementById('main').prepend(d)}
+async function start(){warnStore();$('#login').hidden=true;$('#app').hidden=false;
+ const st=await api('/api/settings');S.start=st.start;S.emps=st.employees;buildNav();go(S.view)}
+$('#bOut').onclick=async()=>{await post('/api/logout');showLogin(false)};
+$('#bExit').onclick=async()=>{if(!confirm('앱을 종료할까요?\n(입력한 내용은 이 기기에 이미 저장되어 있습니다.)'))return;try{await post('/api/logout')}catch(e){}
+ document.body.innerHTML='<div style="display:flex;height:100vh;align-items:center;justify-content:center;flex-direction:column;font-family:sans-serif;color:#555;text-align:center;padding:20px"><h2>앱이 종료되었습니다.</h2><p>이 탭(창)을 닫으시면 됩니다.<br>다시 시작하려면 앱을 다시 여세요.</p><p style="font-size:12px">Product by z2roN</p></div>';setTimeout(()=>{try{if(window.AndroidBridge)AndroidBridge.exitApp();else window.close()}catch(e){}},300)};
+function buildNav(){$('#nav').innerHTML=NAV.map(([k,i,t])=>`<button data-v="${k}" class="${S.view===k?'on':''}"><span>${i}</span>${t}</button>`).join('');
+ $('#nav').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)}}
+function go(v){S.view=v;try{localStorage.setItem('lc_state',JSON.stringify({view:v}))}catch(e){}
+ document.body.classList.remove('printall');buildNav();({cal:vCal,otc:vOtc,otg:vOtg,cmp:vCmp,year:vYear,emp:vEmp,set:vSet,bak:vBak})[v]()}
+/* ---------- common toolbar ---------- */
+function yearOpts(sel){let o='';for(let y=2020;y<=2040;y++)o+=`<option ${y==sel?'selected':''}>${y}</option>`;return o}
+function monthBar(title,opts={}){
+ let h=`<h2>${title}</h2><span class="noprint" style="display:contents">`;
+ if(opts.noMonth!==true){h+=`<button class="sec" id="pv">◀</button><select id="sy">${yearOpts(S.y)}</select>년 `+(opts.yearOnly?'':`<select id="sm">${[...Array(12)].map((_,i)=>`<option value="${i+1}" ${i+1==S.m?'selected':''}>${i+1}월</option>`).join('')}</select>`)+`<button class="sec" id="nx">▶</button>`+(opts.yearOnly?'':`<button class="sec" id="td">이번 달</button>`)}
+ if(opts.start)h+=`<select id="ss" title="달력 시작요일"><option value="0" ${S.start==0?'selected':''}>일요일 시작</option><option value="1" ${S.start==1?'selected':''}>월요일 시작</option></select>`;
+ h+=`<span class="sp"></span>${opts.extra||''}</span>`;$('#bar').innerHTML=h;
+ const rr=()=>go(S.view);
+ if($('#pv'))$('#pv').onclick=()=>{if(opts.yearOnly)S.y--;else{S.m--;if(S.m<1){S.m=12;S.y--}}rr()};
+ if($('#nx'))$('#nx').onclick=()=>{if(opts.yearOnly)S.y++;else{S.m++;if(S.m>12){S.m=1;S.y++}}rr()};
+ if($('#sy'))$('#sy').onchange=e=>{S.y=+e.target.value;rr()};if($('#sm'))$('#sm').onchange=e=>{S.m=+e.target.value;rr()};
+ if($('#td'))$('#td').onclick=()=>{S.y=now.getFullYear();S.m=now.getMonth()+1;rr()};
+ if($('#ss'))$('#ss').onchange=async e=>{S.start=+e.target.value;await post('/api/start',{start:S.start});rr()}}
+const WD=()=>S.start?['월','화','수','목','금','토','일']:['일','월','화','수','목','금','토'];
+function calHead(){const w=WD();return '<tr>'+w.map(x=>`<th class="${x=='일'?'sun':x=='토'?'sat':''}">${x}</th>`).join('')+'</tr>'}
+function cellCls(d){return (d.in?'':'out ')+(d.wd==6?'sun ':d.wd==5?'sat ':'')+(d.hol?'hol ':'')}
+function chip(e){return `<span class="chip ${KCLS[e.k]}">${esc(e.n)}${KLBL(e.k)}</span>`}
+function KLBL(k){return KEL[k]||''}const KEL=KIND_LABEL;
+/* ---------- 달력 ---------- */
+async function vCal(){monthBar('달력',{start:true,extra:'<button class="org" id="rg">＋ 기간 입력</button><button id="pr">🖨 달력 인쇄</button>'});
+ const d=await api(`/api/month?y=${S.y}&m=${S.m}`);S.emps=d.employees;
+ const title=`${d.y}년 ${d.m}월 ${d.title||'직원 휴무·연차 달력'}`;
+ let cal='<table class="cal">'+calHead();
+ for(let w=0;w<6;w++){const days=d.days.slice(w*7,w*7+7);if(!days.some(x=>x.in))continue;cal+='<tr>';
+  for(const x of days){const td=x.date==now.toISOString().slice(0,10)?'tdy':'';
+   cal+=`<td class="${cellCls(x)}${td}" data-d="${x.date}" ${x.in?'':'data-out="1"'}>${x.in?`<div class="dn"><span>${x.day}</span><span class="hn">${esc(x.hol||'')}</span></div>${x.entries.map(chip).join('')}${x.memo?`<div class="memo">📝 ${esc(x.memo)}</div>`:''}`:`<div class="dn" style="opacity:.4">${x.day}</div>`}</td>`}
+  cal+='</tr>'}
+ cal+='</table>';
+ const R=d.rows,T=d.total;
+ const t1=`<table><tr><th class="l">이름</th><th>직위</th><th>휴무<br>일수</th><th>법정<br>휴일</th><th>연차<br>(당월)</th><th>연차<br>누적</th><th>남은<br>연차</th><th>근무<br>일수</th></tr>`+
+  R.map(r=>`<tr><td class="l">${esc(r.name)}</td><td>${esc(r.pos)}</td><td>${f1(r.off)}</td><td>${r.hol}</td><td><b>${f1(r.lv)}</b></td><td>${f1(r.cum)}</td><td><b>${f1(r.remain)}</b></td><td>${f1(r.work)}</td></tr>`).join('')+
+  `<tr class="tot"><td class="l">합계</td><td></td><td>${f1(T.off)}</td><td>${T.hol}</td><td>${f1(T.lv)}</td><td>${f1(T.cum)}</td><td></td><td>${f1(T.work)}</td></tr></table>`;
+ const dc=v=>`<td class="${v?'dif':''}">${f1(v)}</td>`;
+ const t2=`<table><tr><th class="l hc">이름</th><th class="hc">회사<br>휴무</th><th class="hc">휴무<br>차이</th><th class="hc">회사연차<br>(당월)</th><th class="hc">연차<br>차이</th><th class="hc">회사연차<br>누적</th><th class="hc">누적<br>차이</th><th class="hc">남은연차<br>(회사)</th></tr>`+
+  R.map(r=>`<tr><td class="l">${esc(r.name)}</td><td>${f1(r.co_off)}</td>${dc(r.d_off)}<td>${f1(r.co_lv)}</td>${dc(r.d_lv)}<td>${f1(r.co_cum)}</td>${dc(r.d_cum)}<td>${f1(r.co_remain)}</td></tr>`).join('')+`</table>`;
+ const t3=`<table><tr><th class="l">이름</th>${[1,2,3,4,5,6].map(x=>`<th>${x}주</th>`).join('')}<th>월계</th></tr>`+R.map(r=>`<tr><td class="l">${esc(r.name)}</td>${r.weeks.map(v=>`<td>${v==null?'':f1(v)}</td>`).join('')}<td><b>${f1(r.work)}</b></td></tr>`).join('')+'</table>';
+ $('#view').innerHTML=`<div class="calwrap"><div><div class="card"><h2 class="printonly" style="text-align:center;margin:0 0 6px">${esc(title)}</h2>${cal}
+ <div class="legend">입력: 날짜 칸을 눌러 직원·구분 선택 &nbsp;|&nbsp; <span class="chip k-off" style="display:inline">이름=휴무</span> <span class="chip k-lv" style="display:inline">(연)=연차</span> <span class="chip k-half" style="display:inline">(반)=반차 0.5일</span> <span class="chip k-co" style="display:inline">(회휴)(회연)(회반)=회사 기록</span> · 붉은 칸=법정공휴일</div>
+ <div style="margin-top:10px"><b>월 메모</b><textarea class="in" id="mm" rows="3" style="width:100%;margin-top:4px" placeholder="이 달 메모">${esc(d.mmemo)}</textarea></div></div></div>
+ <div class="noprint"><div class="card"><h3>직원별 현황 (${d.y}년 ${d.m}월)</h3>${t1}<div class="small" style="margin-top:4px">평일 ${d.weekdays}일 · 법정공휴일(평일) ${d.hol_weekdays}일</div></div>
+ <div class="card"><h3>회사 기록 대비 (차이 = 직원 − 회사)</h3>${t2}</div><div class="card"><h3>주별 근무일수</h3>${t3}</div></div></div>`;
+ $('.cal').onclick=e=>{const td=e.target.closest('td');if(td&&!td.dataset.out)openDay(td.dataset.d,d)};
+ $('#mm').onchange=async e=>{await post('/api/mmemo',{ym:`${S.y}-${String(S.m).padStart(2,'0')}`,text:e.target.value});toast('저장됨')};
+ $('#pr').onclick=()=>window.print();$('#rg').onclick=()=>openRange(d)}
+function modal(html){$('#modalroot').innerHTML=`<div class="modalbg"><div class="modal">${html}</div></div>`;$('.modalbg').onmousedown=e=>{if(e.target.classList.contains('modalbg'))closeModal()}}
+function closeModal(){$('#modalroot').innerHTML=''}
+function empOpts(){return S.emps.map(n=>`<option>${esc(n)}</option>`).join('')}
+function kindOpts(){return Object.keys(KCLS).map(k=>`<option value="${k}">${{'휴무':'휴무 (이름)','연차':'연차 (연)','반차':'반차 (반) 0.5일','회사휴무':'회사 휴무 (회휴)','회사연차':'회사 연차 (회연)','회사반차':'회사 반차 (회반)'}[k]}</option>`).join('')}
+function openDay(ds,d){const day=d.days.find(x=>x.date==ds);const dt=new Date(ds+'T00:00:00');
+ const lab=`${dt.getFullYear()}년 ${dt.getMonth()+1}월 ${dt.getDate()}일 (${'일월화수목금토'[dt.getDay()]})`+(day.hol?` · <span style="color:var(--rd)">${esc(day.hol)}</span>`:'');
+ if(!S.emps.length){modal(`<h3>${lab}</h3><p>먼저 [직원명부]에서 직원을 등록하세요.</p><button onclick="closeModal();go('emp')">직원명부로 이동</button> <button class="sec" onclick="closeModal()">닫기</button>`);return}
+ modal(`<h3>${lab}</h3><div id="dl"></div>
+ <div class="row"><select id="de">${empOpts()}</select><select id="dk">${kindOpts()}</select><button id="da">추가</button></div>
+ <div class="small">같은 날 같은 직원·구분은 한 번만 들어갑니다.</div>
+ <div style="margin-top:10px"><b>비고</b><textarea class="in" id="dm" rows="2" style="width:100%">${esc(day.memo)}</textarea></div>
+ <div class="row" style="justify-content:flex-end"><button class="sec" id="dc">닫기</button></div>`);
+ const draw=()=>{const cur=d.days.find(x=>x.date==ds).entries;$('#dl').innerHTML=cur.length?cur.map((e,i)=>`<div class="li"><span class="chip ${KCLS[e.k]}" style="display:inline-block;font-size:13px">${esc(e.n)}${KLBL(e.k)||' (휴무)'}</span><button class="sec" data-i="${i}">삭제</button></div>`).join(''):'<div class="small">등록된 내용이 없습니다.</div>'};draw();
+ $('#dl').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const en=d.days.find(x=>x.date==ds).entries[+b.dataset.i];await post('/api/entry/delete',{d:ds,n:en.n,k:en.k});d.days.find(x=>x.date==ds).entries.splice(+b.dataset.i,1);draw()};
+ $('#da').onclick=async()=>{const n=$('#de').value,k=$('#dk').value;await post('/api/entry',{d:ds,n,k});const en=d.days.find(x=>x.date==ds).entries;if(!en.some(x=>x.n==n&&x.k==k))en.push({n,k});draw()};
+ $('#dc').onclick=async()=>{const t=$('#dm').value;if(t!==day.memo)await post('/api/dmemo',{d:ds,text:t});closeModal();vCal()};
+ $('.modalbg').onmousedown=async e=>{if(e.target.classList.contains('modalbg')){const t=$('#dm').value;if(t!==day.memo)await post('/api/dmemo',{d:ds,text:t});closeModal();vCal()}}}
+function openRange(d){if(!S.emps.length){toast('먼저 직원명부에 직원을 등록하세요.');return}
+ const a=`${S.y}-${String(S.m).padStart(2,'0')}-01`;
+ modal(`<h3>기간 입력</h3><div class="row"><select id="re">${empOpts()}</select><select id="rk">${kindOpts()}</select></div>
+ <div class="row"><input type="date" id="ra" value="${a}"> ~ <input type="date" id="rz" value="${a}"></div>
+ <label class="row"><input type="checkbox" id="rs" checked> 쉬는 날(주말·공휴일 휴무 설정된 날)은 제외</label>
+ <div class="row" style="justify-content:flex-end"><button class="sec" onclick="closeModal()">취소</button><button id="ro">입력</button></div>`);
+ $('#ro').onclick=async()=>{const r=await post('/api/entries_range',{n:$('#re').value,k:$('#rk').value,from:$('#ra').value,to:$('#rz').value,skip_off:$('#rs').checked});toast(r.added+'건 입력됨');closeModal();vCal()}}
+/* ---------- 초과달력 ---------- */
+async function vOtc(){monthBar('초과달력',{start:true});
+ const d=await api(`/api/otc?y=${S.y}&m=${S.m}`);
+ let h='<div class="card"><div class="small" style="margin-bottom:8px">그날 근무하는 직원만 표시됩니다(휴무·연차·반차·주말/공휴일 휴무자 제외). 이름 옆에 <b>실제 퇴근시각을 24시간제</b>로 입력(직접 입력 예: <b>1830</b> 또는 <b>18:30</b> / 목록에서 선택도 가능)하면 기준 퇴근시각 이후 시간이 30분 단위(내림)로 초과근무에 자동 기록됩니다. 비우면 삭제됩니다.</div><table class="cal otc">'+calHead();
+ for(let w=0;w<6;w++){const days=d.days.slice(w*7,w*7+7);if(!days.some(x=>x.in))continue;h+='<tr>';
+  for(const x of days){h+=`<td class="${cellCls(x)}" style="cursor:default">`+(x.in?`<div class="dn"><span>${x.day}</span><span class="hn">${esc(x.hol||'')}</span></div>`+x.work.map(p=>`<div class="ot"><span>${esc(p.n)}</span><input type="text" class="in t24" list="tl" inputmode="numeric" maxlength="5" placeholder="HH:MM" autocomplete="off" data-d="${x.date}" data-n="${esc(p.n)}" value="${p.time}"><b>${p.h?'+'+p.h:''}</b></div>`).join(''):`<div class="dn" style="opacity:.4">${x.day}</div>`)+'</td>'}
+  h+='</tr>'}
+ $('#view').innerHTML=h+'</table></div>';
+ $('#view').onchange=async e=>{const i=e.target.closest('.ot input');if(!i)return;const tv=t24(i.value);if(tv===null){toast('24시간제 HH:MM 형식으로 입력하세요 (예: 18:30)');i.value=i.defaultValue;return}i.value=tv;i.defaultValue=tv;const r=await post('/api/ot',{d:i.dataset.d,n:i.dataset.n,time:tv});i.nextElementSibling.textContent=r.h?'+'+r.h:'';toast('저장됨')}}
+/* ---------- 연장기록부 ---------- */
+async function vOtg(){monthBar('연장기록부',{extra:'<button id="pr">🖨 연장기록부 인쇄</button>'});
+ const d=await api(`/api/otg?y=${S.y}&m=${S.m}`);const nd=d.nd;const wdn='월화수목금토일';
+ const dcls=i=>d.holf[i]||d.wd[i]==6?'sun':d.wd[i]==5?'sat':'';
+ let h=`<div class="card"><h2 class="printonly" style="text-align:center;margin:0 0 6px;font-size:22px">${d.y}년 ${d.m}월 연 장 기 록 부 ${esc(d.title||'')}</h2><div class="small noprint" style="margin-bottom:8px">직원 줄은 [초과달력]의 퇴근시각으로 자동 계산됩니다. <b>회사 줄(파란 칸)</b>에 회사 서류의 날짜별 초과시간을 입력하세요. 차이 = 직원 − 회사.</div>
+ <div style="overflow-x:auto"><table class="otg"><tr><th rowspan=2>NO</th><th rowspan=2>직위</th><th rowspan=2>성명</th><th rowspan=2>구분</th>${[...Array(nd)].map((_,i)=>`<th class="${dcls(i)}">${i+1}</th>`).join('')}<th rowspan=2>합계</th></tr><tr>${[...Array(nd)].map((_,i)=>`<th class="${dcls(i)}">${wdn[d.wd[i]]}</th>`).join('')}</tr>`;
+ d.rows.forEach((r,ri)=>{h+=`<tr><td rowspan=3>${ri+1}</td><td rowspan=3>${esc(r.pos)}</td><td rowspan=3>${esc(r.name)}</td><td class="lb">직원</td>${r.emp.map(v=>`<td>${v==null?'':f1(v)}</td>`).join('')}<td><b>${f1(r.sum_emp)}</b></td></tr>`+
+  `<tr><td class="lb" style="color:#1F4E8C">회사</td>${r.co.map((v,i)=>`<td><input type="number" step="0.5" min="0" max="24" data-n="${esc(r.name)}" data-d="${d.y}-${String(d.m).padStart(2,'0')}-${String(i+1).padStart(2,'0')}" value="${v==null?'':v}"></td>`).join('')}<td><b>${f1(r.sum_co)}</b></td></tr>`+
+  `<tr><td class="lb"><b>차이</b></td>${r.diff.map(v=>`<td class="${v?'dif':''}">${v==null?'':f1(v)}</td>`).join('')}<td class="${r.sum_diff?'dif':''}"><b>${f1(r.sum_diff)}</b></td></tr>`});
+ h+=`<tr class="tot"><td colspan=3 rowspan=3>계</td><td>직원</td>${d.tot_emp.map(v=>`<td>${v?f1(v):''}</td>`).join('')}<td>${f1(d.rows.reduce((a,r)=>a+r.sum_emp,0))}</td></tr><tr class="tot"><td>회사</td>${d.tot_co.map(v=>`<td>${v?f1(v):''}</td>`).join('')}<td>${f1(d.rows.reduce((a,r)=>a+r.sum_co,0))}</td></tr><tr class="tot"><td>차이</td>${d.tot_emp.map((v,i)=>{const x=Math.round(((v||0)-(d.tot_co[i]||0))*100)/100;return `<td class="${x?'dif':''}">${x?f1(x):''}</td>`}).join('')}<td>${f1(d.rows.reduce((a,r)=>a+r.sum_diff,0))}</td></tr></table></div>
+ <div class="printonly" style="margin-top:14px;text-align:right;font-size:14px">작성자 : ________ (인) &nbsp;&nbsp;&nbsp; 확인자 : ________ (인)</div></div>`;
+ $('#view').innerHTML=h;
+ $('#view').onchange=async e=>{const i=e.target.closest('.otg input');if(!i)return;await post('/api/coot',{d:i.dataset.d,n:i.dataset.n,hours:i.value});toast('저장됨');vOtg()};
+ $('#pr').onclick=()=>window.print()}
+/* ---------- 월별비교 ---------- */
+function cmpHtml(d,withTitle){const mm=[...Array(12)].map((_,i)=>`<th>${i+1}월</th>`).join('');const unit=d.item=='초과시간'?'시간':d.item=='반차'?'회':'일';
+ let h=`<div class="card">${withTitle?`<h2 style="margin:0 0 6px;font-size:18px">${d.y}년 월별 비교 – ${d.item} (${unit})</h2>`:''}<div style="overflow-x:auto"><table class="cmp"><tr><th>이름</th><th>구분</th>${mm}<th>합계</th></tr>`;
+ d.rows.forEach(r=>{h+=`<tr><td rowspan=3 class="l"><b>${esc(r.name)}</b><div class="small">${esc(r.pos)}</div></td><td>직원</td>${r.emp.map(v=>`<td>${f1(v)}</td>`).join('')}<td><b>${f1(r.sum_emp)}</b></td></tr><tr><td style="color:#1F4E8C">회사</td>${r.co.map(v=>`<td>${f1(v)}</td>`).join('')}<td><b>${f1(r.sum_co)}</b></td></tr><tr><td><b>차이</b></td>${r.diff.map(v=>`<td class="${v?'dif':''}">${f1(v)}</td>`).join('')}<td class="${r.sum_diff?'dif':''}"><b>${f1(r.sum_diff)}</b></td></tr>`});
+ h+=`</table></div><h3 style="margin-top:14px">누적 차이 (1월부터 해당 월까지, 직원 − 회사)</h3><div style="overflow-x:auto"><table class="cmp"><tr><th>이름</th>${mm}</tr>`+d.rows.map(r=>`<tr><td class="l">${esc(r.name)}</td>${r.cum.map(v=>`<td class="${v?'dif':''}">${f1(v)}</td>`).join('')}</tr>`).join('')+'</table></div></div>';return h}
+async function vCmp(){monthBar('월별비교',{yearOnly:true,extra:`<select id="ci">${['휴무일수','반차','연차','초과시간'].map(x=>`<option ${x==S.item?'selected':''}>${x}</option>`).join('')}</select><button id="pr">🖨 이 항목 인쇄</button><button id="pa" class="sec">🖨 4개 항목 모두 인쇄</button>`});
+ const d=await api(`/api/compare?y=${S.y}&item=${encodeURIComponent(S.item)}`);
+ $('#view').innerHTML=`<div class="small noprint" style="margin-bottom:8px">휴무일수 = 일반휴무 + 반차(허용일수 적용) · 연차 = 연차 + 초과 환산 · 반차 = 횟수 · 초과시간 = 연장기록부 합계. 회사 값은 달력의 (회휴)(회연)(회반)와 연장기록부 회사 줄에서 옵니다.</div>`+cmpHtml(d,true);
+ $('#ci').onchange=e=>{S.item=e.target.value;vCmp()};$('#pr').onclick=()=>window.print();
+ $('#pa').onclick=async()=>{let h='';for(const it of ['휴무일수','반차','연차','초과시간']){const x=await api(`/api/compare?y=${S.y}&item=${encodeURIComponent(it)}`);h+=`<div style="page-break-after:always">${cmpHtml(x,true)}</div>`}
+  $('#pall').innerHTML=h;document.body.classList.add('printall');setTimeout(()=>{window.print();document.body.classList.remove('printall');$('#pall').innerHTML=''},200)}}
+/* ---------- 연차현황 ---------- */
+async function vYear(){monthBar('연차현황',{yearOnly:true,extra:'<button id="pr">🖨 인쇄</button>'});const d=await api(`/api/year?y=${S.y}`);
+ $('#view').innerHTML=`<div class="card"><h2 class="printonly" style="margin:0 0 6px">${d.y}년 직원별 연차 사용 현황</h2><div style="overflow-x:auto"><table><tr><th>No</th><th>소속</th><th>직위</th><th>이름</th><th>총연차</th>${[...Array(12)].map((_,i)=>`<th>${i+1}월</th>`).join('')}<th>사용합계</th><th>남은연차</th></tr>`+
+ d.rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.dept)}</td><td>${esc(r.pos)}</td><td class="l">${esc(r.name)}</td><td>${f1(r.grant)}</td>${r.months.map(v=>`<td>${v?f1(v):''}</td>`).join('')}<td><b>${f1(r.used)}</b></td><td><b>${f1(r.remain)}</b></td></tr>`).join('')+'</table></div><div class="small" style="margin-top:6px">총연차 = 입사년도 기준 자동 부여(또는 [연차설정] 직접지정) + 이월. 월별 값은 연차 + 허용일수 초과 환산분입니다.</div></div>';
+ $('#pr').onclick=()=>window.print()}
+/* ---------- 직원명부 ---------- */
+async function vEmp(){monthBar('직원명부',{noMonth:true,extra:'<button id="sv" class="grn">💾 저장</button>'});const d=await api('/api/employees');
+ let rows=d.employees.map(e=>({...e,orig:e.name}));
+ const draw=()=>{$('#view').innerHTML=`<div class="card"><div class="row"><label>달력 제목(선택) <input class="in" id="tt" value="${esc(d.title)}" style="width:260px"></label></div>
+ <div style="overflow-x:auto"><table class="empt"><tr><th>#</th><th>소속</th><th>직위</th><th>이름</th><th>입사<br>년도</th><th>법정공휴일<br>휴무</th><th>토요일<br>휴무</th><th>일요일<br>휴무</th><th>월 휴무 허용일수<br>(반차 포함·선택)</th><th>출근시간<br>(기준)</th><th>퇴근시간<br>(기준)</th><th></th></tr>`+
+ rows.map((e,i)=>{const so=(k)=>`<select class="in" data-k="${k}" data-i="${i}"><option ${e[k]=='O'?'selected':''}>O</option><option ${e[k]=='X'?'selected':''}>X</option></select>`;
+  const inp=(k,t='text',w='')=>`<input class="in" ${w} type="${t}" data-k="${k}" data-i="${i}" value="${esc(e[k]??'')}">`;
+  return `<tr><td>${i+1}</td><td>${inp('dept')}</td><td>${inp('pos')}</td><td>${inp('name')}</td><td>${inp('hire','number','style="width:80px"')}</td><td>${so('hol')}</td><td>${so('sat')}</td><td>${so('sun')}</td><td>${inp('allow','number','step="0.5" min="0"')}</td><td>${inp('tin','text','list="tl" inputmode="numeric" maxlength="5" placeholder="HH:MM" style="width:70px"')}</td><td>${inp('tout','text','list="tl" inputmode="numeric" maxlength="5" placeholder="HH:MM" style="width:70px"')}</td><td><button class="sec" data-del="${i}">삭제</button></td></tr>`}).join('')+`</table></div>
+ <div class="row"><button class="sec" id="ad" ${rows.length>=d.max?'disabled':''}>＋ 직원 추가 (최대 ${d.max}명)</button></div>
+ <div class="small">· 법정공휴일 휴무 O = 평일 공휴일에 쉬는 직원 · 토/일 휴무 O = 해당 요일 휴무 · 월 휴무 허용일수를 지정하면 그 달 휴무+반차(0.5일씩)가 넘는 분량이 연차로 계산됩니다(비우면 제한 없음, 반차는 연차 0.5일).<br>· 연차 부여일수는 입사년도로 자동 계산됩니다(입사 당해 11일, 이후 15일, 3년차부터 2년마다 +1일, 최대 25일). 보정/이월은 [공휴일·연차설정]에서 입력합니다.<br>· 이름을 바꾸면 기존 휴무·연차·초과근무 기록의 이름도 함께 바뀝니다. 이름이 같은 직원은 "김민수A"처럼 구분하세요.<br>· 출근/퇴근시간(기준)은 초과근무 계산에 사용됩니다.</div></div>`;
+  $('#view').oninput=e=>{const t=e.target;if(t.dataset.k!==undefined)rows[+t.dataset.i][t.dataset.k]=t.value};
+  $('#view').onchange=e=>{const t=e.target;if(t.dataset.k=='tin'||t.dataset.k=='tout'){const v=t24(t.value);if(v===null||v===''){toast('24시간제 HH:MM 형식으로 입력하세요 (예: 18:00)');t.value=rows[+t.dataset.i][t.dataset.k]=t.defaultValue;return}t.value=t.defaultValue=rows[+t.dataset.i][t.dataset.k]=v}};
+  $('#view').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='ad'){rows.push({name:'',dept:'',pos:'',hire:'',hol:'O',sat:'O',sun:'O',allow:'',tin:'09:00',tout:'18:00',orig:''});draw()}
+   if(b.dataset.del!==undefined){if(confirm('이 직원을 명부에서 삭제할까요?\n(기록은 남아 있어 같은 이름으로 다시 등록하면 복구됩니다.)')){rows.splice(+b.dataset.del,1);draw()}}}};
+ if(!rows.length)rows.push({name:'',dept:'',pos:'',hire:'',hol:'O',sat:'O',sun:'O',allow:'',tin:'09:00',tout:'18:00',orig:''});draw();
+ $('#sv').onclick=async()=>{const ren=rows.filter(r=>r.orig&&r.name.trim()&&r.orig!==r.name.trim());
+  if(ren.length&&!confirm('이름 변경: '+ren.map(r=>r.orig+' → '+r.name).join(', ')+'\n기존 기록의 이름도 모두 바뀝니다. 계속할까요?'))return;
+  const r=await post('/api/employees',{employees:rows.map(x=>({...x,allow:x.allow===''?null:x.allow,hire:x.hire===''?null:x.hire})),title:$('#tt').value});toast('저장되었습니다.');
+  const st=await api('/api/settings');S.emps=st.employees;vEmp()}}
+/* ---------- 공휴일 / 연차설정 / 비밀번호 / 연도삭제 ---------- */
+async function vSet(){monthBar('공휴일·연차설정',{noMonth:true});const d=await api('/api/settings');let H=d.holidays.map(x=>[...x]),L=d.leave_settings.map(x=>({...x}));
+ const draw=()=>{$('#view').innerHTML=`<div class="calwrap" style="grid-template-columns:1fr 1fr">
+ <div class="card"><h3>법정공휴일 목록 (${H.length}건)</h3><div style="max-height:420px;overflow:auto"><table class="empt"><tr><th>날짜</th><th>명칭</th><th></th></tr>`+H.map((h,i)=>`<tr><td><input class="in" type="date" data-h="0" data-i="${i}" value="${h[0]}"></td><td><input class="in" data-h="1" data-i="${i}" value="${esc(h[1])}"></td><td><button class="sec" data-hd="${i}">삭제</button></td></tr>`).join('')+`</table></div>
+ <div class="row"><button class="sec" id="ha">＋ 추가</button><button class="grn" id="hs">💾 공휴일 저장</button></div><div class="small">2025~2027년이 기본 입력되어 있습니다. 2027년은 정부 고시 전 예정 기준이니 확정 후 확인하세요. 회사 지정 휴일은 행을 추가하세요.</div></div>
+ <div><div class="card"><h3>연차 설정 (연도별 직접지정·이월)</h3><table class="empt"><tr><th>연도</th><th>이름</th><th>연차 직접지정</th><th>이월 연차</th><th></th></tr>`+L.map((l,i)=>`<tr><td><input class="in" type="number" style="width:76px" data-l="year" data-i="${i}" value="${l.year}"></td><td><select class="in" data-l="name" data-i="${i}">${S.emps.map(n=>`<option ${n==l.name?'selected':''}>${esc(n)}</option>`).join('')}</select></td><td><input class="in" type="number" step="0.5" data-l="direct" data-i="${i}" value="${l.direct??''}"></td><td><input class="in" type="number" step="0.5" data-l="carry" data-i="${i}" value="${l.carry??0}"></td><td><button class="sec" data-ld="${i}">삭제</button></td></tr>`).join('')+`</table>
+ <div class="row"><button class="sec" id="la">＋ 추가</button><button class="grn" id="ls">💾 연차설정 저장</button></div><div class="small">직접지정을 비우면 입사년도 기준 자동 계산, 값을 넣으면 그 값이 총연차(+이월)가 됩니다.</div></div>
+ <div class="card"><h3>비밀번호 변경</h3><div class="row"><input type="password" id="po" placeholder="현재 비밀번호"><input type="password" id="pn" placeholder="새 비밀번호(4자 이상)"><button id="pc">변경</button></div></div>
+ <div class="card"><h3>연도 기록 삭제</h3><div class="row"><input type="number" id="cy" value="${S.y}" style="width:90px">년의 휴무·연차·메모·초과근무 기록을 <button class="red" id="cd">삭제</button></div><div class="small">되돌릴 수 없습니다. 먼저 [백업·복원]에서 백업하세요.</div></div></div></div>`;
+ $('#view').oninput=e=>{const t=e.target;if(t.dataset.h!==undefined)H[+t.dataset.i][+t.dataset.h]=t.value;if(t.dataset.l)L[+t.dataset.i][t.dataset.l]=t.value};
+ $('#view').onchange=$('#view').oninput;
+ $('#view').onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.id=='ha'){H.push(['','']);draw()}else if(b.dataset.hd!==undefined){H.splice(+b.dataset.hd,1);draw()}
+  else if(b.id=='hs'){await post('/api/holidays',{holidays:H.filter(h=>h[0])});toast('저장되었습니다.');vSet()}
+  else if(b.id=='la'){L.push({year:S.y,name:S.emps[0]||'',direct:'',carry:0});draw()}else if(b.dataset.ld!==undefined){L.splice(+b.dataset.ld,1);draw()}
+  else if(b.id=='ls'){await post('/api/leave_settings',{leave_settings:L.filter(l=>l.name).map(l=>({...l,direct:l.direct===''?null:l.direct}))});toast('저장되었습니다.')}
+  else if(b.id=='pc'){await post('/api/password',{old:$('#po').value,new:$('#pn').value});toast('비밀번호가 변경되었습니다.');$('#po').value=$('#pn').value=''}
+  else if(b.id=='cd'){const y=$('#cy').value;if(confirm(y+'년의 모든 기록을 삭제할까요? 되돌릴 수 없습니다.')){await post('/api/clear_year',{year:+y});toast('삭제되었습니다.')}}}};
+ draw()}
+/* ---------- 백업·복원 (드래그 업로드) ---------- */
+async function vBak(){monthBar('백업·복원',{noMonth:true});const inf=await api('/api/info');const s=inf.summary;
+ $('#view').innerHTML=`<div class="card"><h3>현재 데이터</h3><div>직원 ${s.employees}명 · 휴무/연차 기록 ${s.entries}건 · 초과근무 ${s.ot}건 · 회사 초과 ${s.co_ot}건 · 메모 ${s.memos}건 · 공휴일 ${s.holidays}건</div><div class="small">저장 위치: ${esc(inf.folder)}</div>
+ <div class="small" id="lbk"></div><div class="row"><button class="grn" id="bk" type="button">⬇ 백업 파일 저장 (.json)</button><button class="org" id="bs" type="button">📤 공유 (카톡·메일·드라이브)</button></div><div class="small">PC 버전과 같은 형식입니다. 여기서 만든 백업은 PC 버전에서, PC 버전의 백업은 여기서 복원할 수 있습니다.</div></div>
+ <div class="card"><h3>복원 / 가져오기</h3><div class="drop" id="dz"><big>📂</big><b>여기에 파일을 끌어다 놓으세요</b><br>또는 <button class="sec" id="pick" type="button">파일 선택</button><br><span class="small">PC 버전 또는 이 앱에서 만든 백업(.json)</span></div><input type="file" id="fi" hidden accept=".json,application/json"><div id="pv2"></div></div>`;
+ const dz=$('#dz');try{const t=localStorage.getItem('lc_lastbk');$('#lbk').textContent=t?'마지막 백업: '+t:'아직 백업한 적이 없습니다. 정기적으로 백업하세요.'}catch(e){}
+ const mk=async()=>{const r=await api('/api/backup');try{localStorage.setItem('lc_lastbk',new Date().toLocaleString('ko-KR'))}catch(e){}const text=JSON.stringify(r.data);return {name:r.name,text,blob:new Blob([text],{type:'application/json'})}};
+ $('#bk').onclick=async()=>{const {name,blob,text}=await mk();if(window.AndroidBridge){AndroidBridge.saveBackup(name,text);vBak();return}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);toast('백업 파일을 저장했습니다. (다운로드 폴더)');vBak()};
+ $('#bs').onclick=async()=>{const {name,blob,text}=await mk();if(window.AndroidBridge){AndroidBridge.shareBackup(name,text);return}const f=new File([blob],name,{type:'application/json'});try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});toast('공유했습니다.')}else toast('이 브라우저는 공유를 지원하지 않습니다. 저장 버튼을 사용하세요.')}catch(e){}};
+ $('#pick').onclick=()=>$('#fi').click();$('#fi').onchange=e=>{if(e.target.files[0])handleFile(e.target.files[0])};
+ ['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('over')}));['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove('over')}));
+ dz.addEventListener('drop',e=>{e.preventDefault();e.stopPropagation();const f=e.dataTransfer.files[0];if(f)handleFile(f)})}
+async function handleFile(f){const buf=await f.arrayBuffer();let j;try{j=await api('/api/import/preview?name='+encodeURIComponent(f.name),{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:buf})}catch(e){return}
+ const a=j.current,b=j.summary;const row=(l,k)=>`<tr><td class="l">${l}</td><td>${a[k]}</td><td><b>${b[k]}</b></td></tr>`;
+ $('#pv2').innerHTML=`<h3 style="margin-top:14px">“${esc(f.name)}” 미리보기</h3><table style="max-width:420px"><tr><th class="l"></th><th>현재</th><th>파일 내용</th></tr>${row('직원','employees')}${row('휴무/연차 기록','entries')}${row('초과근무','ot')}${row('회사 초과','co_ot')}${row('메모','memos')}${row('공휴일','holidays')}</table>
+ <div class="row"><button class="red" id="ap">이 파일로 복원 (현재 데이터를 덮어씀)</button><button class="sec" id="ca">취소</button></div>`;
+ $('#ca').onclick=()=>$('#pv2').innerHTML='';$('#ap').onclick=async()=>{if(!confirm('현재 데이터를 이 파일의 내용으로 덮어씁니다. 계속할까요?'))return;await post('/api/import/apply',{token:j.token});toast('복원되었습니다.');const st=await api('/api/settings');S.emps=st.employees;S.start=st.start;vBak()}}
+window.addEventListener('dragover',e=>e.preventDefault());
+window.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer&&e.dataTransfer.files[0];if(f&&!$('#app').hidden){go('bak');setTimeout(()=>handleFile(f),50)}});
+boot();
+</script></body></html>
